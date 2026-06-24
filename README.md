@@ -32,3 +32,4 @@ index.html 파일에서 코드가 확인된다." 라고 보냈습니다.
 프롬프트에 자세한 설명을 써야 한다는 점을 배웠고, 프롬프트를 자세히 쓰는 것도 어려웠습니다.
 
 ## 6. 제출 링크
+- https://ubiquitous-space-potato-w9xj4w76g92rrj-8000.app.github.dev/
